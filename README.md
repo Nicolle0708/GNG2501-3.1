@@ -1,4 +1,11 @@
 **Open the App**
+1. Download ClearCue presque final.zip
+2. Double click the zip file to extract it
+3. open the extracted folder
+4. Double click the .xcodeproj file to open the complete app in Xcode
+5. Select apple watch simulator
+6. Press command + B to build
+7. Press command + R to run it
 
 **First time set up**
 1. Connect Apple calendar 
