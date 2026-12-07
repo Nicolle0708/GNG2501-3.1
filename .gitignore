@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+__MACOSX/
+._*
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.ipa
+*.dSYM
+
+# Swift
+.build/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Private information
+.env
+.env.*
+!.env.example
+
+# Editor settings
+.vscode/
+
+# Compressed backups
+*.zip
