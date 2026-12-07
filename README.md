@@ -27,7 +27,6 @@ The application transforms calendar information into simplified visual and verba
 | [Final Application](Apple-Watch-App/Final-App/) | Complete final Apple Watch application |
 | [Prototype 1](Apple-Watch-App/Prototypes/Prototype-1/) | Initial interface prototype |
 | [Prototype 2](Apple-Watch-App/Prototypes/Prototype-2/) | Improved notification and instruction prototype |
-| [Pre-Final Prototype](Apple-Watch-App/Prototypes/Pre-Final/) | Intermediate development version |
 | [Calendar API](Calendar-API/) | Python calendar event parser |
 | [Design](Design/) | Logo, interface concepts and visual resources |
 | [Documentation](Documentation/) | Technical documentation and instructions |
@@ -82,8 +81,7 @@ Original repository: [Apple Calendar Event Parser](https://github.com/Gravy1o1/a
 |---|---|---|
 | Nicolle Filion Delgado | Nicolle0708 | |
 | Samuel Bouchard | SamuelBouchard1 | |
-| | Gravy1o1 | Calendar API development |
-| | | |
+| Lynn Océane Bijoux | Gravy1o1 | Calendar API development |
 | | | |
 
 ## Contributing
