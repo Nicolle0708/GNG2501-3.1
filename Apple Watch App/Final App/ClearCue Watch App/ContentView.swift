@@ -883,25 +883,11 @@ struct ContentView: View {
                 VStack(spacing: 6) {
                     
                     
-                    Image(
-                        
-                        
-                        systemName: page.systemIcon
-                    )
-                    
-                    
+                    Image(systemName: page.systemIcon)
                     .resizable()
-                    
-                    
                     .scaledToFit()
-                    
-                    
                     .frame(
-                        
-                        
                         width: geo.size.width * 0.75,
-                        
-                        
                         height: geo.size.height * 0.58
                     )
                     
