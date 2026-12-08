@@ -1127,41 +1127,19 @@ struct ContentView: View {
             
             
             DragGesture(minimumDistance: 25)
-            
-            
                 .onEnded { value in
-                    
                     
                     let horizontal =
                     value.translation.width
-                    
-                    
                     let vertical =
                     value.translation.height
-                    
-                    
                     guard abs(horizontal) >
-                            
-                            
-                            abs(vertical) * 1.3
-                            
-                            
-                            else {
-                        
-                        
+                            abs(vertical) * 1.3 else {
                         return
                     }
-                    
-                    
                     if horizontal > 35 {
-                        
-                        
                         appState.swipeRight()
-                        
-                        
                     } else if horizontal < -35 {
-                        
-                        
                         appState.swipeLeft()
                     }
                 }
